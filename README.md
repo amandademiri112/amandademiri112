@@ -115,9 +115,9 @@ SQL project that demonstrates exploratory data analysis using Brazilian E-Commer
 
 -----
 
-**Upcoming project**
+**Cyber Attacks Analysis**
 ![Static Badge](https://img.shields.io/badge/SQL-blue)  
-Cyberattacks dataset analysis
+SQL project that demonstrates my data cleaning skills, data analysis skills, and interest in intelligence analysis.  
 [View Project](https://github.com/amandademiri112/Cyberattacks_Dataset)  
   
 -----
