@@ -48,7 +48,7 @@ I'm continuously developing my skills, exploring new technologies, and building 
 | Microsoft Teams |  
 
 ## Personal Links
-
+**(Select badge to view profile)**  
 - [![Static Badge](https://img.shields.io/badge/LinkedIn-047cba)
 ](https://www.linkedin.com/in/amanda-demiri-2108a8366/)  
 - [![Static Badge](https://img.shields.io/badge/Indeed-004b8f)
