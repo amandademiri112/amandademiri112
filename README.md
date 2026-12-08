@@ -55,16 +55,11 @@ I'm continuously developing my skills, exploring new technologies, and building 
 ## Goals and Plans
 
 My current goals are:    
+- Job-searching for data roles
 - Strengthening my Python and SQL skills  
-- Creating interactive dashboards 
-- Learning Git and GitHub best practices  
 - Contributing to open-source projects
 - Creating projects for a wide range of related analysis and data jobs
    
-My current plans are:  
-- Create projects that show my proficiency in each data analysis tool I can use  
-- Create a wide range of analysis and data projects that showcase my abilities in different areas
-  
 ## Featured Projects  
 
 ### Coding & Dashboard
