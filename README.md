@@ -49,10 +49,14 @@ I'm continuously developing my skills, exploring new technologies, and building 
 
 ## Personal Links
 
-- [LinkedIn - Profile](https://www.linkedin.com/in/amanda-demiri-2108a8366/)
-- [Credly - Certifications](https://www.credly.com/users/amanda-demiri/edit/badges/credly)
+- [![Static Badge](https://img.shields.io/badge/LinkedIn-047cba)
+](https://www.linkedin.com/in/amanda-demiri-2108a8366/)  
+- [![Static Badge](https://img.shields.io/badge/Indeed-004b8f)
+](https://profile.indeed.com/?hl=en_GB&co=GB&from=gnav-homepage)  
+- [![Static Badge](https://img.shields.io/badge/Credly-eb691f)
+](https://www.credly.com/users/amanda-demiri/edit/badges/credly)  
 
-## Goals and Plans
+## Goals 
 
 My current goals are:    
 - Job-searching for data roles
