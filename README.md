@@ -59,10 +59,10 @@ I'm continuously developing my skills, exploring new technologies, and building 
 ## Goals 
 
 My current goals are:    
-- Job-searching for data roles
+- Job-searching for data, analysis, or assistant roles  
 - Strengthening my Python and SQL skills  
-- Contributing to open-source projects
-- Creating projects for a wide range of related analysis and data jobs
+- Contributing to open-source projects  
+- Creating projects for a wide range of related analysis and data jobs  
    
 ## Featured Projects  
 
