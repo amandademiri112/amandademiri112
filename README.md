@@ -1,6 +1,6 @@
-![Static Badge](https://img.shields.io/badge/Data_Analysis-blue)
-![Static Badge](https://img.shields.io/badge/Business_Analysis-purple)
-![Static Badge](https://img.shields.io/badge/CompTIA_Data%2B-red)  
+![Static Badge](https://img.shields.io/badge/Data_Analysis-58beb4)
+![Static Badge](https://img.shields.io/badge/Business_Analysis-350e66)
+![Static Badge](https://img.shields.io/badge/CompTIA_Data%2B-c9072a)  
 
 # Hello, I'm Amanda  
 
