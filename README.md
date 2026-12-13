@@ -48,14 +48,14 @@ I'm continuously developing my skills, exploring new technologies, and building 
 | Microsoft Teams |  
 
 ## Personal Links
-**(Select badge to view profile)**  
+**(Select badge to view link)**  
 - [![Static Badge](https://img.shields.io/badge/LinkedIn-047cba)
 ](https://www.linkedin.com/in/amanda-demiri-2108a8366/)  
 - [![Static Badge](https://img.shields.io/badge/Indeed-004b8f)
 ](https://profile.indeed.com/?hl=en_GB&co=GB&from=gnav-homepage)  
 - [![Static Badge](https://img.shields.io/badge/Credly-eb691f)
 ](https://www.credly.com/users/amanda-demiri/edit/badges/credly)  
-
+  
 ## Goals 
 
 My current goals are:    
@@ -72,21 +72,21 @@ My current goals are:
 ![Static Badge](https://img.shields.io/badge/SQL-blue) ![Static Badge](https://img.shields.io/badge/Power%20BI-gold)     
 SQL and Power BI project demonstrating exploratory data analysis, feature engineering, interpreting data, and data visualisation, using a pharmacy customer reviews dataset.   
 [View Project](https://github.com/amandademiri112/Cocooncenter_Pharmacy)  
-
+  
 -----  
 
 **Employee Performance Dashboard**
 ![Static Badge](https://img.shields.io/badge/Excel-green) ![Static Badge](https://img.shields.io/badge/Power%20BI-gold)   
 Excel and Power BI project using an artificial employee dataset to demonstrate and refine my abilities to clean, transform, analyse, and visualise data.  
 [View Project](https://github.com/amandademiri112/Employee_Dataset)  
-
+  
 -----
 
 **GPU Sales Analysis**
 ![Static Badge](https://img.shields.io/badge/Python-darkgreen) ![Static Badge](https://img.shields.io/badge/Tableau-teal)  
 Python and Tableau project demonstrating data cleaning, exploratory data analysis, statistical analysis, feature engineering, and data visualisation, using a GPU Sales dataset.  
 [View Project](https://github.com/amandademiri112/GPU_Sales_Data)
-
+  
 -----
 
 **Coffee Sales Dashboard**
@@ -130,4 +130,4 @@ Excel project demonstrating my abilities in data cleaning, data entry and data t
 
 -----
   
-## Thank you for your time, I'm always looking for opportunities to learn, improve and grow as a data professional.
+## Thank you for your time, I'm always looking for opportunities to grow as a data professional.
