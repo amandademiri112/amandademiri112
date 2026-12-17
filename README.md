@@ -66,7 +66,7 @@ My current goals are:
    
 ## Featured Projects  
 
-### ![Static Badge](https://img.shields.io/badge/Coding-blue) ![Static Badge](https://img.shields.io/badge/%26-white) ![Static Badge](https://img.shields.io/badge/Dashboard-lightyellow)  
+### Coding & Dashboard
 
 
 **Pharmacy Reviews Dashboard**
@@ -97,7 +97,7 @@ An Excel dashboard demonstrating data cleaning, pivot tables, data visualisation
 
 -----
 
-### ![Static Badge](https://img.shields.io/badge/Dashboard-lightyellow)  
+### Dashboard
 
 **Airline Flights Analysis**
 ![Static Badge](https://img.shields.io/badge/Power%20BI-gold)  
@@ -106,7 +106,7 @@ Power BI project demonstrating my abilities with creating dashboards, using DAX,
 
 -----
 
-### ![Static Badge](https://img.shields.io/badge/Coding-blue)  
+### Coding 
 
 
 **Brazilian E-Commerce Analysis**
@@ -123,7 +123,7 @@ SQL project that demonstrates my data cleaning skills, data analysis skills, and
   
 -----
 
-### ![Static Badge](https://img.shields.io/badge/Data_Entry-seagreen)  
+### Data Entry
 
 **Ecommerce Inventory Dataset**
 ![Static Badge](https://img.shields.io/badge/Excel-green)   
