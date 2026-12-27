@@ -99,7 +99,7 @@ An Excel dashboard demonstrating data cleaning, pivot tables, data visualisation
 -----
 
 **Upcoming Project**
-![Static Badge](https://img.shields.io/badge/In Progress-grey)  
+![Static Badge](https://img.shields.io/badge/In_Progress-gray)  
 An analysis and dashboard.  
 *Unavailable to currently view*  
 
