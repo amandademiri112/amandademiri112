@@ -96,13 +96,6 @@ Python and Tableau project demonstrating data cleaning, exploratory data analysi
 An Excel dashboard demonstrating data cleaning, pivot tables, data visualisation, and dashboard creation, using a Coffee Sales dataset.  
 [View Project](https://github.com/amandademiri112/Excel_Coffee_Sales)  
 
------
-
-**Assistant Work**
-![Static Badge](https://img.shields.io/badge/In_Progress-grey)  
-Administrative project demonstrating my abilities in basic assistant work, such as: email management, data entry, task tracking, calendar scheduling, document preparation, and professional communication.  
-*Unavailable to currently view*  
-
 -----  
     
 ### Dashboard
@@ -144,5 +137,14 @@ Excel project demonstrating my abilities in data cleaning, data entry and data t
 [View Project](https://github.com/amandademiri112/Ecommerce_Inventory)  
 
 -----
+
+### Assistant Role
+  
+**Assistant Work**
+![Static Badge](https://img.shields.io/badge/In_Progress-lightgrey)  
+Administrative project demonstrating my abilities in basic assistant work, such as: email management, data entry, task tracking, calendar scheduling, document preparation, and professional communication.  
+*Unavailable to currently view*  
+
+-----  
   
 ## Thank you for your time, I'm always looking for opportunities to grow as a data professional.  
