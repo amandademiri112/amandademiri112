@@ -143,7 +143,7 @@ Excel project demonstrating my abilities in data cleaning, data entry and data t
 **Assistant Work**
 ![Static Badge](https://img.shields.io/badge/In_Progress-lightgrey)  
 Administrative project demonstrating my abilities in basic assistant work, such as: email management, data entry, task tracking, calendar scheduling, document preparation, and professional communication.  
-*Unavailable to currently view*  
+[View Project](https://github.com/amandademiri112/Assistant_Work)  
 
 -----  
   
