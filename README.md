@@ -98,9 +98,9 @@ An Excel dashboard demonstrating data cleaning, pivot tables, data visualisation
 
 -----
 
-**Upcoming Project**
-![Static Badge](https://img.shields.io/badge/In_Progress-gray)  
-An analysis and dashboard.  
+**Assistant Work**
+![Static Badge](https://img.shields.io/badge/In_Progress-grey)  
+Administrative project demonstrating my abilities in basic assistant work, such as: email management, data entry, task tracking, calendar scheduling, document preparation, and professional communication.  
 *Unavailable to currently view*  
 
 -----  
